@@ -1,7 +1,8 @@
-"""Run from repository root with Python 3.11+. Only anonymous public API reads."""
+"""Run from repository root with Python 3.11+. Only public API data."""
 from collections import Counter
 from datetime import datetime, timezone, timedelta
 from html import escape
+import os
 import json
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -13,6 +14,8 @@ assets = Path('assets')
 
 def get(path):
     req = Request('https://api.github.com/' + path, headers={'User-Agent':'Yola1147-profile'})
+    if token := os.getenv('PROFILE_TOKEN'):
+        req.add_header('Authorization', 'Bearer ' + token)
     with urlopen(req, timeout=30) as resp:
         return json.load(resp)
 
