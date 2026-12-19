@@ -14,7 +14,7 @@
 
 ## Активность на GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/events-dark.svg"><img width="100%" src="assets/events-light.svg" alt="14 событий за 30 дней"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/events-dark.svg"><img width="100%" src="assets/events-light.svg" alt="26 событий за 30 дней"></picture>
 
 График учитывает до 300 последних событий из публичной ленты GitHub.
 
@@ -22,4 +22,4 @@
 
 GitHub считает объём кода всех авторов в публичных репозиториях и форках. Репозиторий профиля исключён.
 
-[Все репозитории](https://github.com/Yola1147?tab=repositories) · Обновлено 18.12.2026
+[Все репозитории](https://github.com/Yola1147?tab=repositories) · Обновлено 19.12.2026
