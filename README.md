@@ -14,12 +14,12 @@
 
 ## Активность на GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/events-dark.svg"><img width="100%" src="assets/events-light.svg" alt="44 событий за 30 дней"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/events-dark.svg"><img width="100%" src="assets/events-light.svg" alt="52 событий за 30 дней"></picture>
 
 График учитывает до 300 последних событий из публичной ленты GitHub.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img width="100%" src="assets/languages-light.svg" alt="Rust 89.00%, Slint 8.99%, Python 1.05%, Shell 0.81%, PowerShell 0.16%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img width="100%" src="assets/languages-light.svg" alt="Rust 62.84%, Go 16.26%, Svelte 6.71%, Slint 6.35%, Другие 7.84%"></picture>
 
 GitHub считает объём кода всех авторов в публичных репозиториях и форках. Репозиторий профиля исключён.
 
-[Все репозитории](https://github.com/Yola1147?tab=repositories) · Обновлено 21.12.2026
+[Все репозитории](https://github.com/Yola1147?tab=repositories) · Обновлено 22.12.2026
